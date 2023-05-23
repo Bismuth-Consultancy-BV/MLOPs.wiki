@@ -1,6 +1,12 @@
 ### Stable Diffusion - Modular Pipeline
-#### Viewport Rendering
-#### Dreambooth + LoRa Training
+### Viewport Rendering
+Camera to Points allows for directly sampling several AOV from the viewport without having to render. Useful as ControlNet or Guide Image input.
+
+https://github.com/Bismuth-Consultancy-BV/MLOPs/assets/23486196/5755bd5b-b383-4bff-ba19-ef47c4a7961a
+
+
+
+### Dreambooth + LoRa Training
 ### HuggingFace Dataset Creation
 ### Pix2PixHD Training
 ### RemBG
@@ -14,7 +20,13 @@ SAM segements an image into individual masks. You can either have it segment the
 https://github.com/Bismuth-Consultancy-BV/MLOPs/assets/115803478/1735e269-a08c-4244-aa44-825dab628ae2
 
 ### BLIP Caption
+BLIP Captioning allows you to extract a text description from a provided image.
+
+https://github.com/Bismuth-Consultancy-BV/MLOPs/assets/23486196/b9e32bbb-cc33-4a0f-a642-13a0d2ff6442
+
+
 ### CLIP Interrogate
+CLIP Interrogate allows you to extract a text description from a provided image.
 
 https://github.com/Bismuth-Consultancy-BV/MLOPs/assets/115803478/56374b1a-baea-45a8-85bc-a49ffd5b5cbb
 
